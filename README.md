@@ -1,18 +1,25 @@
-# Web Development Practice — Batch 1346
+# Data Science Practice
 
-A collection of introductory HTML and CSS assignments demonstrating page structure, forms, lists, text formatting and simple website layouts.
+A structured learning repository for hands-on data science, analytics and technical interview preparation.
 
-## Selected exercises
+## Topics
 
-- [HTML basics](HTML_basics.html)
-- [Text formatting](Text_Formating.html)
-- [Lists](list.html)
-- [Forms](form.html)
-- [Food website](foodwebsite.html)
-- [Index page](index.html)
+- [SQL](SQL/) — MySQL queries, database design, joins, subqueries, CTEs and window functions.
+- [Python](Python/) — Python fundamentals, problem solving and interview coding exercises.
+- [NumPy](NumPy/) — Array operations, numerical computing and practice exercises.
+- [Pandas](Pandas/) — Data cleaning, transformation, aggregation and exploratory analysis.
+- [Statistics](Statistics/) — Descriptive statistics, probability and inference exercises.
+- [Excel](Excel/) — Spreadsheet formulas, data cleaning, pivot tables and analysis.
+- [Power BI](Power-BI/) — Data modeling, Power Query, DAX and dashboard practice.
+- [Machine Learning](Machine-Learning/) — Preprocessing, model training, evaluation and ML exercises.
+- [Data Visualization](Data-Visualization/) — Charts and exploratory visual analysis.
+- [Interview Questions](Interview-Questions/) — Technical and interview preparation questions with reviewed answers.
+- [Mini Projects](Mini-Projects/) — End-to-end practice projects with documentation.
 
-## Run locally
+## Workflow
 
-Open an HTML file directly in a browser. No dependencies or build process are required.
+Study a concept, solve practice problems, review and test the solutions, then commit the reviewed work with a descriptive message. Exercises will be added as they are completed.
 
-These files preserve the original coursework and learning progression.
+## Status
+
+Practice repository initialized; exercises will be added progressively.
