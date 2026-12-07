@@ -54,3 +54,10 @@ Prioritize the most relevant exercises instead of rushing through the entire ban
 Use synthetic or properly licensed data. Never commit passwords, private records, API keys or unsupported performance claims. Keep assisted reference solutions distinct from your independently attempted and tested work.
 
 Question bank initialized. Progress is tracked with unchecked exercise checkboxes and actual reviewed solution commits.
+
+## Portfolio development
+
+- [Solutions](Solutions/README.md) — independently attempted and reviewed answers.
+- [Daily Progress](Daily-Progress/README.md) — actual learning log.
+- [Mock Tests](Mock-Tests/README.md) — timed interview practice.
+- [Project Studio](Project-Studio/README.md) — six portfolio briefs and reproducible starter implementations.
