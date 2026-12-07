@@ -1,0 +1,6 @@
+order_id,order_date,product,category,quantity,unit_price,unit_cost
+1,2026-01-05,Keyboard,Electronics,2,900,550
+2,2026-01-10,Notebook,Stationery,5,100,55
+3,2026-02-04,Mouse,Electronics,3,450,280
+4,2026-02-11,Notebook,Stationery,4,100,55
+5,2026-03-02,Keyboard,Electronics,1,900,550

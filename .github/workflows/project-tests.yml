@@ -13,3 +13,16 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m unittest discover -s Project-Studio/ecommerce-sql -v
+  ml-starters:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r Project-Studio/requirements.txt
+      - run: |
+          python Project-Studio/uber-fare/train.py
+          python Project-Studio/customer-churn/train.py
+          python Project-Studio/customer-segmentation/segment.py
+          python Project-Studio/resume-screening/match.py

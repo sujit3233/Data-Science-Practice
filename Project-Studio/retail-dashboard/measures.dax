@@ -1,0 +1,7 @@
+// Import orders.csv as Orders; set order_date to Date and numeric columns to numbers.
+Revenue = SUMX(Orders, Orders[quantity] * Orders[unit_price])
+Cost = SUMX(Orders, Orders[quantity] * Orders[unit_cost])
+Gross Margin = [Revenue] - [Cost]
+Margin % = DIVIDE([Gross Margin], [Revenue])
+Orders Count = DISTINCTCOUNT(Orders[order_id])
+Average Order Value = DIVIDE([Revenue], [Orders Count])
