@@ -12,3 +12,8 @@
 Attempt problems yourself first. Save your own reviewed solution with the question ID and an explanation in this folder. Checkboxes are intentionally unchecked until you actually complete the exercise. Use synthetic data, not private or employer data.
 
 SQL dialect: MySQL 8+. Use the shared database setup script.
+
+## Daily learning
+
+- [Day 01 — fundamentals practice script](day-01-fundamentals.sql) (AI-assisted reference; execution not independently verified)
+- [Day 01 — progress notes and interview revision](../Daily-Progress/2026-12-13-sql-day-01.md)
