@@ -11,4 +11,12 @@
 
 Attempt problems yourself first. Save your own reviewed solution with the question ID and an explanation in this folder. Checkboxes are intentionally unchecked until you actually complete the exercise. Use synthetic data, not private or employer data.
 
+## Academy session — 16 December 2026
 
+- [Lecture notes](2026-12-16-lecture-notes.md)
+- [Runnable classwork](2026-12-16-classwork.py)
+- [Five assigned questions and reference solutions](2026-12-16-practice.py)
+- [Interview revision](../Interview-Questions/NumPy/2026-12-16-revision.md)
+- [Daily progress](../Daily-Progress/2026-12-16-numpy.md)
+
+Classwork and assisted reference solutions are not independently completed exercises.
