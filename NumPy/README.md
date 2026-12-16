@@ -15,8 +15,8 @@ Attempt problems yourself first. Save your own reviewed solution with the questi
 
 - [Lecture notes](2026-12-16-lecture-notes.md)
 - [Runnable classwork](2026-12-16-classwork.py)
-- [Five assigned questions and reference solutions](2026-12-16-practice.py)
+- [All 20 assigned questions and reference solutions](2026-12-16-practice.py)
 - [Interview revision](../Interview-Questions/NumPy/2026-12-16-revision.md)
 - [Daily progress](../Daily-Progress/2026-12-16-numpy.md)
 
-Classwork and assisted reference solutions are not independently completed exercises.
+Classwork and assisted reference solutions are not independently completed exercises. The 20-question assignment was worked through and submitted on 16 December; see the daily log for the distinction between independently shown code and guided practice.
