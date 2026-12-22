@@ -11,4 +11,6 @@
 
 Attempt problems yourself first. Save your own reviewed solution with the question ID and an explanation in this folder. Checkboxes are intentionally unchecked until you actually complete the exercise. Use synthetic data, not private or employer data.
 
+## Lecture notes
 
+- [22 December 2026 — Series, indexing, cleaning and GroupBy](2026-12-22/)
