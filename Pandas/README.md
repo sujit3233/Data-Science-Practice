@@ -14,3 +14,7 @@ Attempt problems yourself first. Save your own reviewed solution with the questi
 ## Lecture notes
 
 - [22 December 2026 — Series, indexing, cleaning and GroupBy](2026-12-22/)
+
+## Guided revision
+
+- [23 December 2026 — Reconcile inventory value by brand](2026-12-23/)
