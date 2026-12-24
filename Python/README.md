@@ -11,4 +11,6 @@
 
 Attempt problems yourself first. Save your own reviewed solution with the question ID and an explanation in this folder. Checkboxes are intentionally unchecked until you actually complete the exercise. Use synthetic data, not private or employer data.
 
+## Guided revision
 
+- [24 December 2026 — Bank withdrawals with dictionaries and loops](2026-12-24/)
