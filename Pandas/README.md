@@ -18,3 +18,8 @@ Attempt problems yourself first. Save your own reviewed solution with the questi
 ## Guided revision
 
 - [23 December 2026 — Reconcile inventory value by brand](2026-12-23/)
+
+## Academy review · 25 December 2026
+
+- [CSV cleaning, payroll, sales and validated joins](2026-12-25/academy.py) · AI-assisted
+- [Revision notes and checks](../Daily-Progress/2026-12-25.md)

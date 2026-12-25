@@ -14,3 +14,8 @@ Attempt problems yourself first. Save your own reviewed solution with the questi
 ## Guided revision
 
 - [24 December 2026 — Bank withdrawals with dictionaries and loops](2026-12-24/)
+
+## Self-study · 25 December 2026
+
+- [Evening revision on truth values, arithmetic and salary averages](2026-12-25/evening_revision.py) · AI-assisted
+- [Revision notes and checks](../Daily-Progress/2026-12-25.md)

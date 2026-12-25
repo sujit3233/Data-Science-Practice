@@ -17,3 +17,8 @@ SQL dialect: MySQL 8+. Use the shared database setup script.
 
 - [Day 01 — fundamentals practice script](day-01-fundamentals.sql) (AI-assisted reference; execution not independently verified)
 - [Day 01 — progress notes and interview revision](../Daily-Progress/2026-12-13-sql-day-01.md)
+
+## Academy review · 25 December 2026
+
+- [PDBC practice with SQLite transactions and order filters](2026-12-25/academy.py) · AI-assisted
+- [Revision notes and checks](../Daily-Progress/2026-12-25.md)
