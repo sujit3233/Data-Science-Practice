@@ -14,6 +14,7 @@ Attempt problems yourself first. Save your own reviewed solution with the questi
 ## Guided revision
 
 - [24 December 2026 — Bank withdrawals with dictionaries and loops](2026-12-24/)
+- [26 December 2026 — Plan boxes with divmod and input checks](2026-12-26/)
 
 ## Self-study · 25 December 2026
 
