@@ -1,7 +1,7 @@
-"""Unit 3 - Python Operators | 27 December 2026
+"""Unit 3 - Python Operators and Unit 4 - Conditional Statements | 27 December 2026
 
 Run python3 practice.py to see the sample answers.
-Run python3 practice.py 1 (or 2 through 6) to try one exercise.
+Run python3 practice.py 1 (or 2 through 8) to try one exercise.
 """
 
 import sys
@@ -135,6 +135,32 @@ def expense_report(salary, rent, food, travel, other):
     print(f"Projected yearly savings: {savings * 12}")
 
 
+# UNIT 4 - CONDITIONAL STATEMENTS | 27 December 2026
+# PRACTICAL QUESTIONS
+
+def pass_fail(marks):
+    """Q1. Read marks from 0 to 100. Print Pass for 40 or more, Fail below
+    40 and Invalid Marks for any value outside the valid range.
+    Examples: 35 -> Fail, 65 -> Pass, 123 -> Invalid Marks
+    """
+    if marks < 0 or marks > 100:
+        print("Invalid Marks")
+    elif marks >= 40:
+        print("Pass")
+    else:
+        print("Fail")
+
+
+def salary_parity(salary):
+    """Q2. Read an integer salary and use if-else to report even or odd.
+    Examples: 15000 -> 15000 is Even, 15001 -> 15001 is Odd
+    """
+    if salary % 2 == 0:
+        print(f"{salary} is Even")
+    else:
+        print(f"{salary} is Odd")
+
+
 exercises = [
     (shopping_bill, ("Price", "Quantity", "Discount %"), (1000, 2, 10)),
     (exam_eligibility, ("Attendance %", "Marks"), (82, 65)),
@@ -142,6 +168,8 @@ exercises = [
     (skill_and_scholarship, ("Skill", "Scholarship amount"), ("Python", 10000)),
     (loan_eligibility, ("Salary", "EMI", "Expenses", "Credit score"), (60000, 15000, 25000, 750)),
     (expense_report, ("Salary", "Rent", "Food", "Travel", "Other"), (50000, 15000, 8000, 4000, 5000)),
+    (pass_fail, ("Marks",), (65,)),
+    (salary_parity, ("Salary",), (15000,)),
 ]
 
 
@@ -154,7 +182,7 @@ if __name__ == "__main__":
         interview_answers()
         print("\nPower quiz answers")
         power_quiz()
-    elif len(sys.argv) == 2 and sys.argv[1] in ("1", "2", "3", "4", "5", "6"):
+    elif len(sys.argv) == 2 and sys.argv[1] in ("1", "2", "3", "4", "5", "6", "7", "8"):
         solve, labels, sample = exercises[int(sys.argv[1]) - 1]
         print(solve.__doc__)
         values = []
@@ -163,4 +191,4 @@ if __name__ == "__main__":
             values.append(value if label == "Skill" else int(value))
         solve(*values)
     else:
-        raise SystemExit("Usage: python3 practice.py [1-6]")
+        raise SystemExit("Usage: python3 practice.py [1-8]")
