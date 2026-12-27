@@ -20,3 +20,7 @@ Attempt problems yourself first. Save your own reviewed solution with the questi
 
 - [Evening revision on truth values, arithmetic and salary averages](2026-12-25/evening_revision.py) · AI-assisted
 - [Revision notes and checks](../Daily-Progress/2026-12-25.md)
+
+## Self-study · 27 December 2026
+
+- [Operators, conditional statements and AI-assisted checks](2026-12-27/)
