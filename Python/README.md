@@ -17,6 +17,7 @@ Attempt problems yourself first. Save your own reviewed solution with the questi
 - [26 December 2026 — Plan boxes with divmod and input checks](2026-12-26/)
 - [28 December 2026 — Predict four outputs with augmented assignments and logical operators](2026-12-28/)
 - [29 December 2026 — List equality, identity, mutation and copying](2026-12-29/)
+- [31 December 2026 — Scholarship eligibility with logical operators](2026-12-31/)
 
 ## Self-study · 25 December 2026
 
