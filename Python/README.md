@@ -18,6 +18,7 @@ Attempt problems yourself first. Save your own reviewed solution with the questi
 - [28 December 2026 — Predict four outputs with augmented assignments and logical operators](2026-12-28/)
 - [29 December 2026 — List equality, identity, mutation and copying](2026-12-29/)
 - [31 December 2026 — Scholarship eligibility with logical operators](2026-12-31/)
+- [1 January 2027 — Loan eligibility and monthly savings](2027-01-01/)
 
 ## Self-study · 25 December 2026
 
